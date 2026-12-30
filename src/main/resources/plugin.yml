@@ -1,0 +1,4 @@
+name: HitInfo
+version: '1.0'
+main: ru.saratori.hitinfo.HitInfoPlugin
+api-version: '1.21'
